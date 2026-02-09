@@ -1,0 +1,1 @@
+This repo contains exercises of data engineering zoomcamp using azure services
